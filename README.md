@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello there, I'm choicewolf20 🌌
 
-<!--
-**choicewolf20/choicewolf20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer. Always tinkering.
 
-Here are some ideas to get you started:
+I'm a build engineer. Just a dev and a terminal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off the clock
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+## Right now
+
+- 📚 Learning Scala and TypeScript
+- 🧪 Exploring debugging
+
+## Quick intro
+
+- 🗣️ Learning Danish
+- 💬 Ask me about Python
+- 📍 Based in Philadelphia, USA
+
+## Away from the keyboard
+
+- Never far from traveling
+- Usually outside when the weather cooperates
+
+## Things I build with
+
+- Python & Django
+- Haskell
+- TypeScript, React & Node.js
+- Python
+- Scala
+- C#
+- TypeScript
